@@ -8,6 +8,7 @@ title: "Language Bindings"
 * [JavaScript](https://github.com/pzmarzly/varlink-js)
 * [Python](https://github.com/varlink/python)
 * [Rust](https://github.com/varlink/rust)
+* [Rust (zlink)](https://github.com/z-galaxy/zlink)
 
 ## OS Support
 
@@ -26,13 +27,14 @@ B
 b
 : [Bridge](/#bridge) mode in client connection
 
-|            | Linux | MacOS | Win10 |
-| -----------|:------|:------|:------|
-| C          | TUABb |       |       |
-| Go         | TUABb | TUABb | Tb    |
-| JavaScript | TU    | TU    | T     |
-| Python     | TUABb | TUABb | Tb    |
-| Rust       | TUABb | TUABb | TUBb  |
+|                | Linux | MacOS | Win10 |
+| ---------------|:------|:------|:------|
+| C              | TUABb |       |       |
+| Go             | TUABb | TUABb | Tb    |
+| JavaScript     | TU    | TU    | T     |
+| Python         | TUABb | TUABb | Tb    |
+| Rust           | TUABb | TUABb | TUBb  |
+| Rust (zlink)   | UA    | UA    |       |
 
 ## How to test new language bindings
 
