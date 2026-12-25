@@ -8,7 +8,7 @@ title: "Language Bindings"
 * [JavaScript](https://github.com/pzmarzly/varlink-js)
 * [Python](https://github.com/varlink/python)
 * [Rust](https://github.com/varlink/rust)
-* [Rust (zlink)](https://github.com/z-galaxy/zlink)
+* [Rust (zlink)](https://github.com/z-galaxy/zlink), recommended for new projects on Linux and macOS
 
 ## OS Support
 
