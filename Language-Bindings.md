@@ -9,6 +9,7 @@ title: "Language Bindings"
 * [Python](https://github.com/varlink/python)
 * [Python ayncio](https://github.com/helmutg/asyncvarlink)
 * [Rust](https://github.com/varlink/rust)
+* [Rust (zlink)](https://github.com/z-galaxy/zlink)
 
 ## OS Support
 
@@ -35,6 +36,7 @@ b
 | Python         | TUABb | TUABb | Tb    |
 | Python asyncio | TUA   | TUA   | T     |
 | Rust           | TUABb | TUABb | TUBb  |
+| Rust (zlink)   | UA    | UA    |       |
 
 ## How to test new language bindings
 

@@ -30,6 +30,8 @@ docs:
         url: https://github.com/varlink/python
       - title: "Rust"
         url: https://github.com/varlink/rust
+      - title: "Rust (zlink)"
+        url: https://github.com/z-galaxy/zlink
       - title: "Testing/Certification"
         url: /Language-Bindings#how-to-test-new-language-bindings
 
